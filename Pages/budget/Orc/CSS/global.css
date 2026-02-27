@@ -1,0 +1,1298 @@
+/*  fonte (font-family, font-size, font-weight, font-style)
+    cor
+    background
+    margin
+    padding
+    display (justify-content, align-itens, text-align, text-justify, flex, gap)
+    border
+    tamanho 
+    cursor
+    position */
+
+/*FONTS*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 998;
+    display: none;
+    transition: opacity 0.3s ease;
+}
+
+
+
+
+
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (min-width: 1826px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #titulo-orc {
+        font-size: 2.1rem;
+    }
+
+    .productNome-container {
+        max-width: 1050px;
+    }
+
+    .productNome {
+        font-size: 1.75rem;
+    }
+
+    .produto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        width: 550px;
+    }
+
+    .produto-larger {
+        gap: 25px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        max-width: 450px;
+        gap: 8px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: 1.05rem;
+    }
+
+    .info-text {
+        display: flex;
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 10px;
+    }
+
+    .info-text strong {
+        padding: 0px;
+        font-size: 1.05rem;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .9rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 30px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.22rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.28rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.25rem;
+        width: 200px;
+        height: 30px;
+    }
+
+    #btnOrcar {
+        font-size: 1.25rem;
+        padding: 12px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+    
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #titulo-orc {
+        font-size: 2rem;
+    }
+
+    .productNome-container {
+        max-width: 850px;
+    }
+
+    .productNome {
+        font-size: 1.65rem;
+    }
+
+    .produto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        width: 500px;
+    }
+
+    .produto-larger {
+        gap: 25px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        max-width: 450px;
+        gap: 5px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: 1rem;
+    }
+
+    .info-text {
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 10px;
+    }
+
+    .info-text strong {
+        padding: 0px;
+        font-size: 1rem;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .9rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 30px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.15rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.2rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.15rem;
+        width: 200px;
+        height: 30px;
+    }
+
+    #btnOrcar {
+        font-size: 1.15rem;
+        padding: 15px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #titulo-orc {
+        font-size: 1.9rem;
+    }
+
+    .productNome-container {
+        max-width: 650px;
+    }
+
+    .productNome {
+        font-size: 1.55rem;
+    }
+
+    .budget {
+        padding: 35px 10px 0px 10px;
+    }
+
+    .produto {
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 400px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        max-width: none;
+        gap: 5px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .95rem;
+    }
+
+    .info-text {
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 8px;
+    }
+
+    .info-text strong {
+        padding: 0px;
+        font-size: .95rem;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .9rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 25px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.1rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.2rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.1rem;
+        width: 200px;
+        height: 30px;
+    }
+
+    #btnOrcar {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    #titulo-orc {
+        font-size: 1.8rem;
+    }
+
+    .productNome-container {
+        max-width: 500px;
+    }
+
+    .productNome {
+        font-size: 1.45rem;
+    }
+
+    .budget {
+        padding: 35px 10px 0px 10px;
+    }
+
+    .produto {
+        margin-top: 20px;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 350px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .9rem;
+    }
+
+    .info-text {
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 5px;
+    }
+
+    .info-text strong {
+        padding: 0px;
+        font-size: .9rem;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .8rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 15px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.1rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.18rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.1rem;
+        width: 200px;
+        height: 30px;
+    }
+
+    #btnOrcar {
+        font-size: 1.1rem;
+        padding: 13px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #titulo-orc {
+        font-size: 1.4rem;
+    }
+
+    .productNome-container {
+        max-width: 500px;
+    }
+
+    .productNome {
+        font-size: 1.3rem;
+    }
+
+    .budget {
+        padding: 35px 10px 0px 10px;
+    }
+
+    .produto {
+        margin-top: 20px;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 350px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .9rem;
+    }
+
+    .info-text {
+        font-size: .9rem;
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 5px;
+    }
+
+    .info-text strong {
+        font-size: .90rem;  
+        padding: 0px;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .80rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 15px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.2rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.15rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.1rem;
+        width: 180px;
+        height: 29px;
+    }
+
+    #btnOrcar {
+        font-size: 1rem;
+        padding: 11px;
+    }    
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 480px) {
+ 
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 22px;
+    }
+
+    #titulo-orc {
+        font-size: 1.35rem;
+    }
+
+    .productNome-container {
+        max-width: 500px;
+    }
+
+    .productNome {
+        font-size: 1.25rem;
+    }
+
+    .budget {
+        padding: 35px 10px 0px 10px;
+    }
+
+    .produto {
+        margin-top: 20px;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 350px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .85rem;
+    }
+
+    .info-text {
+        font-size: .85rem;
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 5px;
+    }
+
+    .info-text strong {
+        font-size: .85rem;  
+        padding: 0px;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .75rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 15px;
+        gap: 45px;
+    }
+
+    .text-orc p {
+        font-size: 1.15rem;
+    }
+
+    .btn-orc {
+        gap: 40px;
+    }
+
+    .btns label {
+        font-size: 1.1rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: 1.1rem;
+        width: 170px;
+        height: 27px;
+    }
+
+    #btnOrcar {
+        font-size: 1rem;
+        padding: 10px;
+    }    
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 420px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #titulo-orc {
+        font-size: 1.2rem;
+    }
+
+    .productNome-container {
+        max-width: 500px;
+    }
+
+    .productNome {
+        font-size: 1.1rem;
+    }
+
+    .budget {
+        padding: 35px 10px 0px 10px;
+    }
+
+    .produto {
+        margin-top: 20px;
+        padding: 15px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 350px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .75rem;
+    }
+
+    .info-text {
+        font-size: .75rem;
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 5px;
+    }
+
+    .info-text strong {
+        font-size: .75rem;  
+        padding: 0px;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .7rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 10px;
+        gap: 40px;
+    }
+
+    .text-orc p {
+        font-size: .95rem;
+    }
+
+    .btn-orc {
+        gap: 25px;
+    }
+
+    .btns label {
+        font-size: 1rem;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: .9rem;
+        width: 150px;
+        height: 24px;
+    }
+
+    #btnOrcar {
+        font-size: .8rem;
+        padding: 11px;
+    }    
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .title-orc {
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    #titulo-orc {
+        font-size: 1.05rem;
+    }
+
+    .productNome-container {
+        max-width: 450px;
+    }
+
+    .productNome {
+        font-size: .9rem;
+    }
+
+    .budget {
+        padding: 30px 10px 0px 10px;
+    }
+
+    .produto {
+        margin-top: 5px;
+        padding: 10px 5px 15px 3px;
+    }
+
+    .carousel-container {
+        max-width: 300px;
+    }
+
+    .produto-larger {
+        display: flex;
+        flex-direction: column;
+        gap: 55px;
+    }
+
+    .img-desc {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #productImg:hover {
+        padding: 5px;
+    }
+
+    .thumbnails {
+        padding: 0px 10px;
+    }
+
+    .text-product {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    #productNome, 
+    #productCodigo, 
+    #precoEspecial {
+        font-size: .65rem;
+    }
+
+    .info-text {
+        font-size: .65rem;
+        padding-top: 7px;
+        padding-right: 3px;
+        padding-left: 10px;
+        gap: 5px;
+    }
+
+    .info-text strong {
+        font-size: .65rem;  
+        padding: 0px;
+    }
+
+    .back-desc {
+        margin-top: 12px;
+        padding: 0;
+    }
+
+    .back-desc p {
+        font-size: .6rem;
+    }
+
+    .description {
+        padding: 7px 3px 15px 10px;
+    }
+
+    .btns {
+        margin-top: 10px;
+        gap: 40px;
+    }
+
+    .text-orc p {
+        font-size: .8rem;
+    }
+
+    .btn-orc {
+        gap: 25px;
+    }
+
+    .btns label {
+        font-size: .85rem;
+        gap: 15px;
+    }
+
+    .btns label input {
+        padding-top: 2px;
+        font-size: .8rem;
+        width: 130px;
+        height: 22px;
+    }
+
+    #btnOrcar {
+        font-size: .75rem;
+        padding: 10px;
+    }    
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}

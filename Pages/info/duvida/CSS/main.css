@@ -1,0 +1,235 @@
+main {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 65px;
+    /* border: 5px solid #126dbd; */
+    border-top: 5px solid  #F4D423;
+    margin-bottom: 80px;
+}
+
+.container-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    gap: 85px;
+}
+
+#orcamento {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    gap: 35px;
+}
+
+#orcamento h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 7px;
+    color: #000;
+}
+
+#orcamento p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 28px;
+}
+
+#pagamento {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    gap: 35px;
+}
+
+#pagamento h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 8px;
+    color: #000;
+}
+
+#pagamento p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 30px;
+}
+
+#entrega {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    gap: 35px;
+}
+
+#entrega h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.8Rem;
+    letter-spacing: 8px;
+    color: #000;
+}
+
+#entrega p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 30px;
+}
+
+#gravacao {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+    gap: 85px;
+}
+
+#gravacao h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 8px;
+    color: #000;
+}
+
+#gravacao p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    margin-top: 15px;
+    line-height: 30px;
+}
+
+#laser {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+#laser h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#laser article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+#serigrafia {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+#serigrafia h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#serigrafia article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+#adesivo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+#adesivo h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#adesivo article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+#impressao {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+#impressao h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#impressao article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+#relevo {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+#relevo h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 1px;
+}
+
+#relevo article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}

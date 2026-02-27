@@ -1,0 +1,437 @@
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (max-width: 2127px) {
+
+}
+
+
+
+@media (min-width: 1826px) {
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    .products li a {
+        font-size: 13.5px;
+        padding: 12.5px;
+    }
+    
+    #all {  
+        padding: 11px;
+    }
+
+    .lines {
+        width: 16px;
+        height: 12px;
+    }
+
+    .container-itens a {
+        font-size: .95rem;
+    }
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) and (max-width: 1500px) {
+
+    .products li + li + li + li + li + li + li + li + li + li {
+        display: none;
+    }
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    .products li + li + li + li + li + li + li + li + li + li {
+        display: none;
+    }
+
+    .navbar h1 {
+        font-size: 31px;
+    }
+
+    .container-itens h1 {
+        font-size: 30px;
+    }
+
+    .container-itens a {
+        font-size: .9rem;
+    }
+
+    .container-images {
+        height: 200px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+    
+    /* #eletronicos {
+        padding: 25px 7px;
+    }    */
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    .products li + li + li + li + li + li + li + li {
+        display: none;
+    }
+    
+    #all {
+        gap: 9px;
+    }
+
+    .lines {
+        width: 16px;
+        height: 12px;
+    }
+
+    .navbar h1 {
+        font-size: 29px;
+    }
+
+    .container-itens h1 {
+        font-size: 28px;
+    }
+
+    .container-itens a {
+        font-size: .87rem;
+    }
+
+    .container-images {
+        height: 160px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    .products {
+        gap: 16px;
+    }
+
+    .products li + li + li + li + li + li {
+        display: none;
+    }
+
+    #all {
+        padding: 11px;
+    }
+
+    .navbar h1 {
+        font-size: 27px;
+    }
+
+    .container-itens h1 {
+        font-size: 26px;
+    }
+
+    .container-itens a {
+        font-size: .85rem;
+    }
+
+    .container-images {
+        height: 110px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    .products {
+        gap: 16px;
+    }
+    
+    .products li + li + li + li + li + li {
+        display: none;
+    }
+
+    .products li, .products li a {
+        font-size: 12px;
+    }
+    
+    .products li a {
+        padding: 12px 10px;
+    }
+    
+    #all {
+        font-size: 12px;
+        padding: 12px 10px;
+    }
+    
+    .lines {
+        width: 15px;
+        height: 10px;
+    }
+
+    .navbar {
+        width: 380px;
+        left: -380px;
+        top: 0;
+        height: 100%;
+        z-index: 1000;
+    }
+
+    .navbar h1 {
+        font-size: 25px;
+    }
+
+    .container-itens h1 {
+        font-size: 24.5px;
+    }
+
+    .container-itens a {
+        font-size: .82rem;
+    }
+
+    .container-images {
+        height: 110px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+}
+
+
+
+@media (min-width: 480px) {
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .products {
+        gap: 9px;
+    }
+
+    .products li + li + li + li + li + li {
+        display: none;
+    }
+
+    .products li, .products li a {
+        font-size: 10.5px;
+    }
+    
+    .products li a {
+        padding: 11px 10px;
+    }
+
+    #all {
+        font-size: 10.5px;
+        padding: 11px 10px;
+    }
+    
+    .lines {
+        width: 13px;
+        height: 10px;
+    }
+
+    .navbar {
+        width: 360px;
+        left: -360px;
+        top: 0;
+        height: 100%;
+        z-index: 1000;
+    }
+
+    .container-images {
+        height: 100px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+}
+
+
+
+@media (max-width: 420px) {
+
+    .products {
+        padding: 2px;   
+        gap: 10px;
+    }
+
+    .products li + li + li + li + li + li {
+        display: none;
+    }
+
+    .products li, .products li a {
+        font-size: 10px;
+    }
+    
+    .products li a {
+        padding: 8px 9px;
+    }       
+
+    #all {
+        font-size: 10px;
+        padding: 8px 9px;
+    }
+    
+    .lines {
+        width: 13px;
+        height: 8px;
+    }
+
+    .navbar {
+        width: 300px;
+        left: -300px;
+        top: 0;
+        height: 100%;
+        z-index: 1000;
+    }
+
+    .navbar h1 {
+        font-size: 20px;
+    }
+
+    .container-itens h1 {
+        font-size: 19.5px;
+    }
+
+    .container-itens a {
+        font-size: .75rem;
+    }
+
+    .container-images {
+        height: 90px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+}
+
+
+
+@media (min-width: 380px) {
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    .products {
+        padding: 1.5px;   
+        gap: 7px;
+    }
+
+    .products li, .products li a {
+        font-size: 9px;
+    }
+    
+    .products li a {
+        padding: 8px 9px;
+    }       
+
+    #all {
+        font-size: 9px;
+        padding: 8px 9px;
+        gap: 5px;
+    }
+    
+    .lines {
+        width: 11px;
+        height: 8px;
+    }
+
+    .navbar {
+        width: 290px;
+        left: -290px;
+        top: 0;
+        height: 100%;
+        z-index: 1000;
+    }
+
+    .navbar h1 {
+        font-size: 19.5px;
+    }
+
+    .container-itens h1 {
+        font-size: 19px;
+    }
+
+    .container-itens a {
+        font-size: .7rem;
+    }
+
+    .container-images {
+        height: 80px;
+    }
+
+    .slider {
+        height: 100%;
+        object-fit: fill;
+    }
+
+    .products li + li + li + li + li + li {
+        display: none;
+    }
+
+}

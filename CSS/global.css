@@ -1,0 +1,889 @@
+/*  fonte (font-family, font-size, font-weight, font-style)
+    cor
+    background
+    margin
+    padding
+    display (justify-content, align-itens, text-align, text-justify, flex, gap)
+    border
+    tamanho 
+    cursor
+    position */
+
+/*FONTS*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 998;
+    display: none;
+    transition: opacity 0.3s ease;
+}
+
+
+
+
+
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (max-width: 2127px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .container-scroll {
+        gap: 40px;
+    }
+    
+    .scroll {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+    
+    .scroll-products {
+        padding-left: calc(50% - 5px);
+        padding-right: 20px;
+        gap: 25px;
+        scroll-snap-type: none;
+        overflow-x: auto;
+        overflow-y: visible;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    
+    .scroll-products .box {
+        scroll-snap-align: none;
+    }
+
+    .scroll-products a:first-child {
+        margin-left: -1250px;
+    }
+    
+    .scroll-products::before {
+        content: '';
+        flex: 0 0 calc(50% - 150px);
+        height: 1px;
+    }
+    
+    .scroll-products::after {
+        content: '';
+        flex: 0 0 20px;
+        height: 1px;
+    }
+
+    /*  */
+
+
+    
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 1826px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+    
+    .box-products {
+        gap: 40px;
+    }
+
+    .container-scroll {
+        gap: 35px;
+    }
+
+    .box .cod {
+        top: 14px;
+        left: 15px;
+    }
+
+    .box:hover .cod {
+        top: 11px;
+        left: 12px;
+    } 
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) and (max-width: 1500px) {
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        gap: 35px;
+    }
+    
+    .container-scroll {
+        padding-bottom: 35px;
+        gap: 35px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1.7rem;
+    }
+    
+    .scroll {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+    
+    .scroll-products {
+        padding-left: calc(50% - 5px);
+        padding-right: 20px;
+        gap: 25px;
+        scroll-snap-type: none;
+        overflow-x: auto;
+        overflow-y: visible;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    
+    .scroll-products .box {
+        scroll-snap-align: none;
+    }
+    
+    .scroll-products a:first-child {
+        margin-left: -950px;
+    }
+    
+    .scroll-products::before {
+        content: '';
+        flex: 0 0 calc(50% - 150px);
+        height: 1px;
+    }
+    
+    .scroll-products::after {
+        content: '';
+        flex: 0 0 20px;
+        height: 1px;
+    }
+
+    .box {
+        width: 260px;
+        height: 395px;
+
+    }
+
+    .box .cod {
+        font-size: 11.5px;
+        top: 13px;
+        left: 15px;
+    }
+
+    .box:hover .cod {
+        top: 10px;
+        left: 12px;
+    }  
+
+    .box .img-container {
+        height: 240px;
+
+    }
+
+    .box .description {
+        font-size: 14.6px;
+    }
+
+    .box .orc {
+        font-size: 14.5px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        gap: 35px;
+    }
+
+    .container-scroll {
+        padding-bottom: 35px;
+        gap: 35px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1.7rem;
+    }
+
+    .scroll-products, 
+    .scroll-products * {
+        user-select: none;   
+        -webkit-user-drag: none; 
+    }
+
+    .scroll {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+    
+    .scroll-products {
+        padding-left: calc(50% - 5px);
+        padding-right: 20px;
+        gap: 30px;
+        scroll-snap-type: none;
+        overflow-x: auto;
+        overflow-y: visible;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    
+    .scroll-products .box {
+        scroll-snap-align: none;
+    }
+
+    .scroll-products a:first-child {
+        margin-left: -760px;
+    }
+    
+    .scroll-products::before {
+        content: '';
+        flex: 0 0 calc(50% - 150px);
+        height: 1px;
+    }
+    
+    .scroll-products::after {
+        content: '';
+        flex: 0 0 20px;
+        height: 1px;
+    }
+    
+    .scroll-btn {
+        display: none;
+    }
+
+    .box {
+        width: 270px;
+        height: 375px;
+    }
+
+    .box .cod {
+        font-size: 11px;
+        top: 13px;
+        left: 14px;
+    }
+
+    .box:hover .cod {
+        top: 9px;
+        left: 11px;
+    }  
+
+    .box .img-container {
+        height: 220px;
+    }
+
+    .box .description {
+        font-size: 14px;
+    }
+
+    .box .orc {
+        font-size: 14px;
+    }
+
+    .scroll-products {
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+        scroll-behavior: auto;
+        transform: translateZ(0);
+        backface-visibility: hidden;
+        perspective: 1000;
+        will-change: scroll-position;
+    }
+    
+    .scroll-products * {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    .scroll-products {
+        cursor: grab;
+        touch-action: pan-y pinch-zoom;
+    }
+    
+    .scroll-products.dragging {
+        cursor: grabbing;
+        touch-action: none;
+    }
+    
+    .scroll-products.dragging .box {
+        transition: transform 0.1s ease;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        gap: 25px;
+    }
+
+    .container-scroll {
+        padding-bottom: 35px;
+        gap: 30px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1.35rem;
+        border-bottom: none;
+    }
+
+    .scroll-products {
+        gap: 10px;
+    }
+
+    .box {
+        width: 200px;
+        height: 340px;
+    }
+
+    .box .cod {
+        font-size: 10px;
+        top: 12px;
+        left: 15px;
+        padding: 5px 15px;
+    }
+
+    .box:hover .cod {
+        top: 9px;
+        left: 12px;
+    }   
+
+    .box .img-container {
+        height: 200px;
+    }
+
+    .box .description {
+        font-size: 13px;
+    }
+
+    .box .orc {
+        font-size: 12px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        padding-top: 35px;
+        gap: 55px;
+    }
+
+    .container-scroll {
+        padding-top: 0px;
+        padding-bottom: 0px;
+        gap: 35px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1.1rem;
+        letter-spacing: 5px;
+        border-bottom: none;
+    }
+
+    .scroll-products {
+        gap: 10px;
+    }
+
+    .box {
+        width: 180px;
+        height: 320px;
+    }
+
+    .box .cod {
+        font-size: 9px;
+        top: 12px;
+        left: 14px;
+        padding: 5px 12px;
+    }
+    
+    .box:hover .cod {
+        top: 9px;
+        left: 12px;
+    }
+
+    .box .img-container {
+        height: 180px;
+    }
+
+    .box .description {
+        font-size: 11px;
+    }
+
+    .box .orc {
+        font-size: 11px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 480px) {
+ 
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        padding-top: 35px;
+        gap: 60px;
+    }
+
+    .container-scroll {
+        padding-top: 0px;
+        padding-bottom: 0px;
+        gap: 30px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1rem;
+        letter-spacing: 5px;
+        border-bottom: none;
+    }
+
+    .scroll-products {
+        gap: 10px;
+    }
+
+    .box {
+        width: 180px;
+        height: 320px;
+    }
+
+    .box .cod {
+        font-size: 9px;
+        top: 12px;
+        left: 14px;
+        padding: 5px 12px;
+    }
+    
+    .box:hover .cod {
+        top: 9px;
+        left: 10px;
+    }
+
+    .box .img-container {
+        height: 180px;
+    }
+
+    .box .description {
+        font-size: 11px;
+    }
+
+    .box .orc {
+        font-size: 11px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 420px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        padding-top: 35px;
+        gap: 60px;
+    }
+
+    .container-scroll {
+        padding-top: 0px;
+        padding-bottom: 0px;
+        gap: 30px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: 1rem;
+        letter-spacing: 5px;
+        border-bottom: none;
+    }
+
+    .scroll-products {
+        gap: 10px;
+    }
+
+    .box {
+        width: 150px;
+        height: 280px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .box .cod {
+        font-size: 8.5px;
+        top: 10px;
+        left: 12px;
+        padding: 4px 10px;
+    }
+    
+    .box:hover .cod {
+        top: 8px;
+        left: 8px;
+    }
+
+    .box .img-container {
+        height: 150px;
+    }
+
+    .box .description {
+        font-size: 10.5px;
+    }
+
+    .box .orc {
+        font-size: 10px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    .box-products {
+        padding-top: 35px;
+        gap: 60px;
+    }
+
+    .container-scroll {
+        padding-top: 0px;
+        padding-bottom: 0px;
+        gap: 25px;
+    }
+
+    .container-scroll h1,
+    .container-scroll2 h1 {
+        font-size: .9rem;
+        letter-spacing: 5px;
+        border-bottom: none;
+    }
+
+    .scroll-products {
+        gap: 10px;
+    }
+
+    .box {
+        width: 70px;
+        height: 285px;
+        padding-top: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 17px;
+    }
+
+    .box .cod {
+        font-size: 8px;
+        top: 12px;
+        left: 12px;
+        padding: 4px 9px;
+    }
+    
+    .box:hover .cod {
+        top: 8px;
+        left: 8px;
+    }
+
+    .box .img-container {
+        height: 140px;
+    }
+
+    .box .description {
+        font-size: 10px;
+    }
+
+    .box .orc {
+        font-size: 9.5px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}

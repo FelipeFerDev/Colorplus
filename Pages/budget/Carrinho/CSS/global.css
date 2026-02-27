@@ -1,0 +1,1000 @@
+/*  fonte (font-family, font-size, font-weight, font-style)
+    cor
+    background
+    margin
+    padding
+    display (justify-content, align-itens, text-align, text-justify, flex, gap)
+    border
+    tamanho 
+    cursor
+    position */
+
+/*FONTS*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 998;
+    display: none;
+    transition: opacity 0.3s ease;
+}
+
+
+
+
+
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (min-width: 1826px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+    
+    main {
+        max-width: 1200px;
+        flex: 1;
+        margin: 15px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    .title-orc {
+        margin-top: 20px;
+    }
+
+    #titulo-orc {
+        font-size: 2.2rem;
+    }
+
+    .form-container h1 {
+        font-size: 1.75rem;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 30px;
+    }
+
+    #formCarrinho div p {
+        font-size: 1rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 950px;
+        flex: 1;
+        margin: 15px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    .title-orc {
+        margin-top: 20px;
+    }
+
+    #titulo-orc {
+        font-size: 2.1rem;
+    }
+
+    .item img {
+        width: 105px;
+        height: 105px;
+    }
+    
+    .meta .nome {
+        font-size: 1.1rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .9rem;
+    }
+
+    .form-container h1 {
+        font-size: 1.7rem;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 30px;
+    }
+
+    #formCarrinho div p {
+        font-size: 1rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn button {
+        font-size: .85rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+    
+    main {
+        max-width: 800px;
+        flex: 1;
+        margin: 15px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    .title-orc {
+        margin-top: 20px;
+    }
+
+    #titulo-orc {
+        font-size: 2.1rem;
+    }
+
+    .item img {
+        width: 95px;
+        height: 95px;
+    }
+    
+    .meta .nome {
+        font-size: 1.05rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .85rem;
+    }
+
+    .form-container h1 {
+        font-size: 1.65rem;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 30px;
+    }
+
+    #formCarrinho div p {
+        font-size: .9rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn button {
+        font-size: .8rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 600px;
+        flex: 1;
+        margin: 10px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+    
+    .title-orc {
+        margin-top: 15px;
+    }
+
+    .item {
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .item img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .meta .descricao {
+        display: none;
+    }
+    
+    .meta .nome {
+        font-size: 1.05rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .8rem;
+    }
+    
+    .remover {
+        font-size: .8rem;    
+    }
+
+    #titulo-orc {
+        font-size: 1.9rem;
+    }
+
+    .form-container form div {
+        gap: 15px;
+    }
+
+    .form-container h1 {
+        font-size: 1.5rem;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 20px;
+    }
+
+    #formCarrinho div p {
+        font-size: .85rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn button {
+        font-size: .75rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 500px;
+        flex: 1;
+        margin: 10px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    section {
+        padding: 25px 13px;
+    }
+    
+    .title-orc {
+        margin-top: 15px;
+    }
+
+    .item {
+        padding: 6px 12px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .item img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .meta .descricao {
+        display: none;
+    }
+    
+    .meta .nome {
+        font-size: .95rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .8rem;
+    }
+    
+    .remover {
+        font-size: .8rem;
+    }
+
+    #titulo-orc {
+        font-size: 1.85rem;
+    }
+
+    .form-container form div {
+        gap: 15px;
+    }
+
+    .form-container h1 {
+        font-size: 1.3rem;
+    }
+
+    .form-container input {
+        height: 20px;
+        width: 240px;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 20px;
+    }
+
+    #formCarrinho div p {
+        font-size: .8rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn button {
+        font-size: .65rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 480px) {
+ 
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 450px;
+        flex: 1;
+        margin: 10px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    section {
+        padding: 25px 18px;
+    }
+    
+    .title-orc {
+        margin-top: 15px;
+    }
+
+    .item {
+        padding: 6px 12px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .item img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .meta .descricao {
+        display: none;
+    }
+    
+    .meta .nome {
+        font-size: .9rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .75rem;
+    }
+    
+    .remover {
+        font-size: .75rem;
+    }
+
+    #titulo-orc {
+        font-size: 1.8rem;
+    }
+
+    .form-container form div {
+        gap: 15px;
+    }
+
+    .form-container h1 {
+        font-size: 1.3rem;
+    }
+
+    .form-container input {
+        height: 20px;
+        width: 220px;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 20px;
+    }
+
+    #formCarrinho div p {
+        font-size: .75rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn button {
+        font-size: .65rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 420px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 370px;
+        flex: 1;
+        margin: 15px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    section {
+        padding: 20px 6px;
+        gap: 15px;
+    }
+    
+    /* .title-orc {
+        margin-top: 15px;
+    } */
+
+    #titulo-orc {
+        font-size: 1.35rem;
+    }
+
+    .item {
+        padding: 6px 12px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .item img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .meta .nome {
+        font-size: .75rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .6rem;
+    }
+    
+    .remover {
+        font-size: .6rem;
+        padding: 10px;
+    }
+
+    .form-container {
+        gap: 25px;
+        padding: 10px;
+    }
+
+    .form-container form div {
+        gap: 15px;
+    }
+
+    .form-container h1 {
+        font-size: 1.05rem;
+    }
+
+    .form-container input {
+        font-size: .65rem;
+        /* width: 200px; */
+        width: 100%;
+        height: 20px;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 20px;
+    }
+
+    #formCarrinho div p {
+        font-size: .75rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn {
+        gap: 15px;
+    }
+
+    .btn button {
+        font-size: .55rem;
+    }
+
+    .btn #finalizar {
+        padding: 15px;
+    }
+
+    .btn #limpar {
+        padding: 14px;
+    }
+
+    .btn #finalizar:hover {
+        padding: 18px;
+    }
+
+    .btn #limpar:hover {
+        padding: 17px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        max-width: 350px;
+        flex: 1;
+        margin: 15px auto;
+        margin-bottom: 50px;
+        padding: 0;
+    }
+
+    section {
+        padding: 20px 6px;
+        gap: 12px;
+    }
+    
+    /* .title-orc {
+        margin-top: 15px;
+    } */
+
+    #titulo-orc {
+        font-size: 1.2rem;
+    }
+
+    .item {
+        padding: 6px 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .item img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .meta .nome {
+        font-size: .7rem;
+    }
+    
+    .meta .codigo, 
+    .meta .especial,
+    .meta .quantidades {
+        font-size: .55rem;
+    }
+    
+    .remover {
+        font-size: .55rem;
+        padding: 10px;
+    }
+
+    .form-container {
+        gap: 25px;
+        padding: 10px;
+    }
+
+    .form-container form div {
+        gap: 15px;
+    }
+
+    .form-container h1 {
+        font-size: .95rem;
+    }
+
+    .form-container input {
+        font-size: .6rem;
+        /* width: 200px; */
+        width: 100%;
+        height: 5px;
+    }
+
+    #formCarrinho {
+        gap: 45px;
+    }
+
+    #formCarrinho div {
+        gap: 20px;
+    }
+
+    #formCarrinho div p {
+        font-size: .65rem;
+    }
+
+    #tel-fixo {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    #cbu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .btn {
+        gap: 15px;
+        padding-left: 8px;
+    }
+
+    .btn button {
+        font-size: .5rem;
+    }
+
+    .btn #finalizar {
+        padding: 14px;
+    }
+
+    .btn #limpar {
+        padding: 13px;
+    }
+
+    .btn #finalizar:hover {
+        padding: 16px;
+    }
+
+    .btn #limpar:hover {
+        padding: 15px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}

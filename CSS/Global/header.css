@@ -1,0 +1,436 @@
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (max-width: 2127px) {
+
+}
+
+
+
+@media (min-width: 1826px) {
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    .search-box {
+        width: 24rem;
+    }
+
+    .logo img {
+        width: 245px;
+        height: 60px;
+    } 
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) and (max-width: 1500px) {
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    .container {
+        gap: 1rem;
+    }
+
+    .logo img {
+        content: url(/Content/img/Banners/logo-soft.png);
+        /* content: url(/Content/img/Banners/logo-soft.png); */
+        width: 69px;
+        height: 55px;
+    }
+
+    .search-box {
+        width: 20rem;
+        height: 2.2rem;
+        padding: 20px 5px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 12px;
+    }
+
+    .appears {
+        font-size: 14px;
+        padding: 12px 5px;
+    }
+    
+    .nav-info {
+        top: 47px;
+    }
+
+    .car {
+        padding: 5px;
+        gap: 10px;
+    }
+
+    .car {
+        border-bottom: none;
+    }
+
+    .car:hover {
+        border-bottom: none;
+    }
+
+    .car p {
+        font-size: 14px;
+    }
+
+    .car-icon {
+        width: 35px;
+        height: 40px;
+    }
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+
+    .container {
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .logo img {
+        /* margin-right: 45px; */
+        width: 65px;
+        height: 55px;
+    }
+
+    .search-box {
+        margin-left: 5px;
+    }
+
+    .search-text {
+        width: 100%;
+    }
+
+    .info {
+        display: none;
+    }
+
+    .car {
+        background-color: transparent;
+    }
+
+    .car-buy p {
+        display: none;
+    }
+
+    .car-icon {
+        width: 50px;
+        height: 55px;
+    } 
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+}
+
+
+
+@media (max-width: 768px) {
+    
+    .container {
+        gap: 30px;
+    }
+
+    .logo img {
+        /* margin-right: 40px; */
+        width: 60px;
+        height: 50px;
+    }
+
+    .search-box {
+        width: 17rem;
+        height: 2.3rem;
+        padding: 5px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 11.5px;
+    }
+
+    .lupe {
+        width: 1.1rem;
+        height: .8rem;
+    }
+
+    .car-icon {
+        width: 45px;
+        height: 50px;
+    }
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    /* HEADER */
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        max-width: 550px;
+    }
+
+    .container {
+        padding: 15px 5px;
+        gap: 30px;
+    }
+
+    .logo img {
+        /* margin-right: 30px; */
+        width: 55px;
+        height: 48px;
+    }
+
+    .search-box {
+        width: 14.5rem;
+        height: 2.2rem;
+        padding: 6px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 11px;
+    }
+
+    .lupe {
+        width: .85rem;
+        height: .70rem;
+    }
+
+    .lupe img {
+        width: .83rem;
+        height: .55rem;
+    }
+
+    .car-icon {
+        width: 43px;
+        height: 47px;
+    }
+
+}
+
+
+
+@media (min-width: 480px) {
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        padding: 15px 5px;
+        gap: 20px;
+    }
+
+    .logo img {
+        /* margin-right: 23px; */
+        width: 45px;
+        height: 42px;
+    }
+
+    .search-box {
+        width: 14rem;
+        height: 2rem;
+        padding: 5px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 10.5px;
+    }
+
+    .search-box input {
+        font-size: 10px;
+    }
+
+    .search-btn {
+        padding: 6px;
+    }
+
+    .lupe {
+        width: .85rem;
+        height: .65rem;
+    }
+
+    .car-icon {
+        width: 35px;
+        height: 40px;
+    }
+
+}
+
+
+
+@media (max-width: 420px) {
+    
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        padding: 15px 1px;
+        gap: 25px;
+    }
+
+    .logo img {
+        /* margin-right: 18.5px; */
+        width: 39px;
+        height: 36px;
+    }
+
+    .search-box {
+        width: 12rem;
+        height: 1.8rem;
+        margin-left: 4px;
+        padding: 1px 3px 1px 3px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 9px;
+    }
+
+    .search-box input {
+        font-size: 9.5px;
+    }
+
+    .search-btn {
+        padding: 4px;
+    }
+
+    .lupe {
+        width: .65rem;
+        height: .55rem;
+    }
+
+    .car-icon {
+        width: 33px;
+        height: 37px;
+    }
+
+}
+
+
+
+@media (min-width: 380px) {
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        padding: 15px 1px;
+        gap: 22px;
+    }
+
+    .logo img {
+        /* margin-right: 18.5px; */
+        width: 37px;
+        height: 36px;
+    }
+
+    .search-box {
+        padding: 5px 3px 5px 4px;
+        width: 11rem;
+        height: 1.65rem;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 8.5px;
+    }
+
+    .search-box input {
+        font-size: 10px;
+    }
+
+    .search-btn {
+        padding: 4px;
+    }
+
+    .lupe {
+        /* width: .6rem;
+        height: .5rem; */
+        width: .6rem;
+        height: .5rem;
+    }
+
+    .car-icon {
+        width: 31px;
+        height: 35px;
+    }
+
+}

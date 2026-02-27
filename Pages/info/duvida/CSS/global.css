@@ -1,0 +1,622 @@
+/*  fonte (font-family, font-size, font-weight, font-style)
+    cor
+    background
+    margin
+    padding
+    display (justify-content, align-itens, text-align, text-justify, flex, gap)
+    border
+    tamanho 
+    cursor
+    position */
+
+/*FONTS*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 998;
+    display: none;
+    transition: opacity 0.3s ease;
+}
+
+
+
+
+
+/* MEDIA QUERIES */ 
+
+
+/* ESTILOS DESKTOP */
+
+@media (min-width: 1826px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1825px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+    
+    
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS DESKTOP PEQUENO */  
+
+@media (min-width: 1366px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1366px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        margin-bottom: 100px;
+    }
+
+    .logo-main {
+        width: 275px;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS TABLET */
+
+@media (min-width: 1024px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+    
+    .logo-main {
+        width: 265px;
+    }
+
+    .container-content {
+        max-width: 750px;
+        gap: 65px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 30px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {
+        font-size: 1.75rem;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: 1.05rem;
+    }
+
+    #gravacao {
+        gap: 45px;
+    }
+
+    #gravacao div {
+        gap: 50px;
+    }
+
+    #gravacao article {
+        flex-direction: column;
+        gap: 25px;
+    }
+    
+    #gravacao img {
+        width: 260px;
+    }
+
+    #gravacao h2 {
+        font-size: 1.7rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE */
+
+@media (min-width: 768px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    .logo-main {
+        width: 240px;
+    }
+
+    .container-content {
+        max-width: 800px;
+        gap: 55px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 20px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {
+        font-size: 1.3rem;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: .9rem;
+    }
+
+    #orcamento h1 {
+        letter-spacing: 4px;
+    }
+
+    #gravacao {
+        gap: 50px;
+    }
+
+    #gravacao img {
+        width: 240px;
+    }
+
+    #gravacao h2 {
+        font-size: 1.3rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+
+
+/* ESTILOS MOBILE PEQUENO */
+
+@media (max-width: 560px) {
+
+    /* HEADER */
+    
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        gap: 60px;
+        margin-bottom: 50px;
+    }
+
+    .logo-main {
+        width: 220px;
+    }
+
+    .container-content {
+        max-width: 800px;
+        gap: 55px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 15px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {
+        font-size: 1.1rem;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: .8rem;
+    }
+
+    #orcamento h1 {
+        letter-spacing: 4px;
+    }
+
+    #gravacao {
+        gap: 50px;
+    }
+
+    #gravacao img {
+        width: 220px;
+    }
+
+    #gravacao h2 {
+        font-size: 1.2rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 480px) {
+ 
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        gap: 55px;
+    }
+
+    .logo-main {
+        width: 210px;
+    }
+
+    .container-content {
+        max-width: 850px;
+        gap: 55px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 15px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {
+        font-size: .9rem;
+        letter-spacing: 6px;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: .75rem;
+    }
+
+    #orcamento h1 {
+        letter-spacing: 3.5px;
+    }
+
+    #gravacao {
+        gap: 35px;
+    }
+
+    #gravacao img {
+        width: 200px;
+    }
+
+    #gravacao h2 {
+        font-size: 1rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 420px) {
+    
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        gap: 55px;
+    }
+
+    .logo-main {
+        width: 190px;
+    }
+
+    .container-content {
+        max-width: 700px;
+        gap: 55px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 15px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {
+        font-size: .8rem;
+        letter-spacing: 5px;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: .65rem;
+    }
+
+    #orcamento h1 {
+        letter-spacing: 3px;
+    }
+
+    #gravacao {
+        gap: 30px;
+    }
+
+    #gravacao img {
+        width: 190px;
+    }
+
+    #gravacao h2 {
+        font-size: .8rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (min-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    /* HEADER */
+
+    /*  */
+
+
+
+    /* MAIN */
+
+    main {
+        gap: 50px;
+        margin-bottom: 45px;
+    }
+
+    .logo-main {
+        width: 190px;
+    }
+
+    .container-content {
+        max-width: 700px;
+        gap: 55px;
+    }
+
+    #orcamento, #pagamento, #entrega, #gravacao {
+        gap: 10px;
+    }
+
+    #orcamento h1, #pagamento h1, #entrega h1, #gravacao h1 {   
+        font-size: .75rem;
+        letter-spacing: 4px;
+    }
+
+    #orcamento p, #pagamento p, #entrega p, #gravacao p {
+        font-size: .6rem;
+    }
+
+    #orcamento h1 {
+        letter-spacing: 3px;
+    }
+
+    #gravacao {
+        gap: 30px;
+    }
+
+    #gravacao img {
+        width: 170px;
+    }
+
+    #gravacao h2 {
+        font-size: .8rem;
+    }
+
+    /*  */
+
+
+
+    /* FOOTER */
+
+    /*  */
+
+}

@@ -1,0 +1,218 @@
+html, body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+main {
+    max-width: 1250px;
+    flex: 1;
+    margin: 30px auto;
+    margin-bottom: 60px;
+    padding: 0 20px;
+}
+
+.title-orc {
+    margin-top: 15px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#titulo-orc {
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.3rem;
+    letter-spacing: 10px;
+    color: #000;
+}
+
+section {
+    padding: 25px;
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.vazio {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+}
+
+.item {
+    display: flex;
+    align-items: flex-start;
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    gap: 16px;
+}
+
+.item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.meta {
+    flex: 1;
+}
+
+.meta .nome {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.meta .codigo,
+.meta .especial,
+.meta .quantidades {
+    font-size: 14px;
+    margin: 2px 0;
+}
+
+.meta .descricao {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #555;
+}
+
+.remover {
+    font-weight: bolder;
+    color: #fff;
+    background: #042949;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    transition: .3s;
+}
+
+.remover:hover {
+    cursor: pointer;
+    padding: 12px;
+}
+
+.form-container {
+    border: 4px solid #042949;
+    margin-top: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.form-container form {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form-container form div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-container h1 {
+    font-size: 1.85rem;
+}
+
+.form-container form div p {
+    font-weight: bold;
+}
+
+::placeholder {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 12px;
+}
+
+#formCarrinho {
+    gap: 45px;
+    padding: 8px;
+}
+
+#formCarrinho div {
+    gap: 30px;
+}
+
+.form-container input {
+    font-family: "Montserrat", sans-serif;
+    width: 300px;
+    height: 24px;
+    padding: 10px;
+}
+
+.bar {
+    background-color: #042949;
+    border: none;
+    height: 3px;
+}
+
+.btn {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: background 0.3s;
+}
+
+.btn #finalizar {
+    font-family: "Montserrat", sans-serif;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    color: #fff;
+    background: #07355e;
+    border: none;
+    border-radius: 8px;
+    padding: 18px;
+    transition: .3s;
+}
+
+.btn #finalizar:hover {
+    cursor: pointer;
+    padding: 20px;
+}
+
+.btn #limpar {
+    font-family: "Montserrat", sans-serif;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    color: #fff;
+    /* color: #000; */
+    background: #474646;
+    /* background: #555; */
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    transition: .3s;
+}
+
+.btn #limpar:hover {
+    cursor: pointer;
+    padding: 18px;
+}

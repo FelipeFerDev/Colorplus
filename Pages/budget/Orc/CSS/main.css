@@ -1,0 +1,284 @@
+.budget {
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-bottom: 45px;
+    padding: 60px 60px 0px 60px;
+}
+
+.title-orc {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#titulo-orc {
+    font-size: 35px;
+    letter-spacing: 5px;
+    color: #000;
+}
+
+.productNome {
+    font-size: 1.8rem;
+    letter-spacing: 10px;
+    color: #000;
+}
+
+.produto {
+    padding: 25px 45px 45px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.produto-larger {
+    display: flex;
+    gap: 30px;
+}
+
+.img-desc {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    gap: 30px;
+}
+ 
+#imagem-border {
+    /* border-top: 7px solid #F4D423;
+    border-left: 7px solid #F4D423;
+    border-right: 7px solid #042949;
+    border-bottom: 7px solid #042949; */
+    position: relative;
+}
+
+.carousel-container {
+    max-width: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-container button {
+    padding: 0px 8px;
+    cursor: pointer;
+}
+
+#productImg {
+    /* padding: 15px; */
+    padding: 7%;
+    background-size: auto;
+    width: 100%;
+    height: auto;
+    /* width: 620px;
+    height: 620px; */
+    transition: .4s;
+}
+
+#productImg:hover {
+    padding: 0px;
+}
+
+#prevBtn {
+    position: absolute;    
+    background-color: transparent;
+    border: none;
+    left: 0px;
+}
+
+#prevBtn img {
+    width: 20px;
+    transform: rotate(180deg);
+}
+
+#nextBtn {
+    position: absolute;
+    background-color: transparent;
+    border: none;
+    right: 0px;
+}
+
+#nextBtn img {
+    width: 20px;
+}
+
+.thumbnails {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 450px;
+    gap: 8px;
+    /* margin-top: 10px; */
+    justify-content: center;
+}
+
+.thumbnails img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border: 2px solid transparent;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.thumbnails img:hover {
+    border-color: #999;
+}
+
+.thumbnails img.active {
+    border-color: #000;
+}
+
+/* .info-text.precoEspecial {
+    padding-bottom: 1px;
+} */
+
+.back-desc {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0px;
+    /* background-color: #07355e; */
+}
+
+.description {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 22px;
+    /* border-left: 3.2px solid #000; */
+    max-width: 35rem;
+    padding: 8px;
+}
+
+.text-product {
+    font-size: 17px;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.info-text {
+    color: #000;
+    padding: 15px;
+}
+
+.info-text span {
+    color: #000;
+    font-weight: 500;
+}
+
+.bold {
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 6px;
+}
+
+#gravaSection {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#gravaSection select {
+    padding: 10px 50px;
+}
+
+.select-wrapper {
+    padding: 0px 5px;
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.select-wrapper select {
+    width: 100%;
+    padding-right: 30px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.select-arrow {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #666;
+    font-size: 12px;
+}
+
+.select-wrapper.selected .select-arrow {
+    display: none;
+}
+
+.select-arrow img {
+    padding: 1px;
+    width: 15px;
+    transform: rotate(90deg);
+}
+
+.btns {
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+}
+
+.text-orc {
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.btn-orc {
+    display: flex;
+    gap: 100px;
+}
+
+.btns label {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    color: #000;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btns label input {
+    font-size: 20px;
+    text-align: center;
+    width: 250px;
+    height: 35px;
+}
+
+#btnOrcar {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #F4D423;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    transition: .4s;
+}
+
+#btnOrcar:hover {
+    background-color: #042949;
+}
+
+#btnOrcar img {
+    width: 40px;
+}

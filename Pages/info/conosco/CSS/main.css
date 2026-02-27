@@ -1,0 +1,129 @@
+main {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 65px;
+    /* border: 5px solid #126dbd; */
+    border-top: 5px solid  #F4D423;
+    margin-bottom: 80px;
+}
+
+.contato {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 22px;
+    max-width: 900px;
+    gap: 30px;
+}
+
+.contato h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.3rem;
+    letter-spacing: 8px;
+    color: #000;
+}
+
+.contato p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.4rem;
+    text-align: start;
+    line-height: 28px;
+}
+
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+    margin-top: 25px;
+    gap: 50px;
+}
+
+.form-container form {
+    display: flex;
+    flex: 1 1 55%;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-container input, textarea {
+    padding: 10px;
+    font-size: 14px;
+    width: 500px;    
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.form-container textarea {
+    height: 150px;
+    resize: none;
+}
+
+form input:required:invalid {
+    border: 1px solid #F4D423;
+}
+
+.form-container button {
+    background-color: #F4D423;
+    color: #fff;
+    font-weight: bolder;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    width: 500px;
+    transition: .2s;
+}
+
+.form-container button:hover {
+    background-color:#fff;
+    color:#F4D423;
+}
+
+form ::placeholder {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #000;
+    font-weight: 500;
+}
+
+.info-contato {
+    flex: 1 1 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.info-contato p {
+    font-size: 22px;
+    line-height: 32px;
+}
+
+#whats {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#whats img {
+    width: 100px;
+}
+
+#send {
+    font-size: 20px;
+}
+
+#send strong {
+    font-size: 22px;
+}
+
+.info-contato-mobile {
+    display: none;
+}
